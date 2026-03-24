@@ -61,14 +61,14 @@ setup(
     author_email="kwabena.amponsem@mithrilsecurity.io, luacs.bourtoule@nithrilsecurity.io",
     classifiers=["Programming Language :: Python :: 3"],
     install_requires=[
-        "grpcio==1.47.0",
+        "grpcio==1.53.2",
         "grpcio-tools==1.47.0",
-        "protobuf==3.20.2",
+        "protobuf==5.29.6",
         "six==1.16.0",
-        "torch==1.12.0",
+        "torch==2.8.0",
         "numpy==1.23.1",
         "typing-extensions==4.3.0",
-        "tqdm==4.64.0",
+        "tqdm==4.66.3",
     ],
     package_data={'': ['protos']}
 )
