@@ -12,7 +12,7 @@ importlib-metadata==4.12.0
     # via
     #   markdown
     #   mkdocs
-jinja2==3.1.2
+jinja2==3.1.6
     # via
     #   mkdocs
     #   mkdocs-material
@@ -23,17 +23,17 @@ markdown==3.3.7
     #   mkdocs-material
     #   pymdown-extensions
 markdown-include==0.7.0
-    # via -r docs/requirements.in
+    # via -r requirements.in
 markupsafe==2.1.1
     # via jinja2
 mergedeep==1.3.4
     # via mkdocs
 mkdocs==1.3.1
     # via
-    #   -r docs/requirements.in
+    #   -r requirements.in
     #   mkdocs-material
 mkdocs-material==8.4.0
-    # via -r docs/requirements.in
+    # via -r requirements.in
 mkdocs-material-extensions==1.0.3
     # via mkdocs-material
 packaging==21.3
@@ -56,5 +56,5 @@ six==1.16.0
     # via python-dateutil
 watchdog==2.1.9
     # via mkdocs
-zipp==3.8.1
+zipp==3.19.1
     # via importlib-metadata
